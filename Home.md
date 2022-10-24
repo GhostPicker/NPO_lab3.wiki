@@ -13,7 +13,7 @@
 
 1.Перейти на любой товар из категории "LIMITED EDITION";
 ![image](https://user-images.githubusercontent.com/90055659/197589916-60c88890-0c54-46ec-806c-9985f4d8207b.png)
-2.Нажать на кнопку "В КОРЗИНУ"
+2.Нажать на кнопку "В корзину"
 
 3.Для перехода в корзину нажать на иконку "Корзина";
 ![image](https://user-images.githubusercontent.com/90055659/197590613-52b5c053-f97d-4463-9e85-bb878fd0192a.png)
