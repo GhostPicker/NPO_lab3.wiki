@@ -77,17 +77,21 @@
 Отображаются товары с введенным названием
 
 # Тест 7
-## Переход на страницу в соц.сети
+## Сортировка товаров по цене
 
-1.Пролистать вниз страницы
+1.Перейти на страницу какого-либо каталога
 
-2.Нажать на кнопку с обозначением соц.сети(например,Instagram)
+2.Нажать на кнопку "Исходная сортировка"
 
-![image](https://user-images.githubusercontent.com/90055659/202664029-7bc6345f-5f38-43c4-a5ef-56d721aac32c.png)
+![image](https://user-images.githubusercontent.com/90055659/202671018-244c22b0-957b-4c7d-9d48-beda7382ca20.png)
 
-![image](https://user-images.githubusercontent.com/90055659/202664275-467b939a-22e6-40af-b357-afbb9d9cf54d.png)
+3.Выбрать "Цены:по возрастанию"
+![image](https://user-images.githubusercontent.com/90055659/202671098-6f8cf2ec-e752-4e97-9d2e-671f7768f01d.png)
 
-Переход на страницу магазина в Instagram 
+![image](https://user-images.githubusercontent.com/90055659/202671399-48a20306-487d-471c-adc3-759066fb7ee1.png)
+
+
+Товар сортируется по цене
 
 # Тест 8
 ## Приминение купона на скидку 10%
