@@ -104,6 +104,8 @@
 
 
 5.Вводим купон и нажимаем применить купон
+![image](https://user-images.githubusercontent.com/90055659/202666304-76d947c7-561e-46f8-a9f3-470f8bfb1e23.png)
+
 
 ![image](https://user-images.githubusercontent.com/90055659/202665376-8862baf5-5398-49ef-9347-89b2088c9784.png)
 
