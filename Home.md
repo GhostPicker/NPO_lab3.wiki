@@ -1,6 +1,6 @@
 # Функциональные тест кейсы
 ## Описание
-Было проведено 2 тест-кейса App url:https://www.nikifilinistore.ru/
+Было проведено 10 тест-кейсов App url:https://www.nikifilinistore.ru/
 # Тест 1
 ## Открытие каталога "LIMITED EDITION"
 1.Перейти по ссылке;
